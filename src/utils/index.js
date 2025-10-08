@@ -6,3 +6,5 @@
 export { parseCode } from './parser'
 export { analyzeCode } from './analyzer'
 export { FIELD_TYPE_MAP, getFieldTypeLabel, extractFieldPrefix } from './fieldTypeMapping'
+export * from './codeReorderer'
+export * from './codeGenerator'

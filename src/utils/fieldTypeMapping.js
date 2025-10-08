@@ -10,12 +10,32 @@ export const FIELD_TYPE_MAP = {
 }
 
 /**
+ * Mapping of workflow field type prefixes to emoji icons
+ */
+export const FIELD_TYPE_ICONS = {
+  stxt: '📝',
+  ltxt: '📄',
+  cal: '📅',
+  grd: '📊',
+  sec: '📋'
+}
+
+/**
  * Get human-readable label for a field type prefix
  * @param {string} prefix - The field type prefix (e.g., 'stxt')
  * @returns {string} The label or the prefix itself if not found
  */
 export function getFieldTypeLabel(prefix) {
   return FIELD_TYPE_MAP[prefix] || prefix
+}
+
+/**
+ * Get emoji icon for a field type prefix
+ * @param {string} prefix - The field type prefix (e.g., 'stxt')
+ * @returns {string} The emoji icon or a default icon if not found
+ */
+export function getFieldTypeIcon(prefix) {
+  return FIELD_TYPE_ICONS[prefix] || '🔧'
 }
 
 /**

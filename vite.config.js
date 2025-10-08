@@ -9,6 +9,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 export default defineConfig({
   plugins: [react()],
   base: './',
+  define: {
+    'process.env': {}
+  },
   server: {
     port: 3000,
     open: true
